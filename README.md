@@ -14,7 +14,7 @@ I like building software with stacks I don't always know yet ;) — read the doc
 ## Work & Wins
 
 - **Ex Full-Stack SDE Intern, Sridattam** (`Aug–Nov 2026`) — Worked with the team on a live e-commerce platform: storefront, role-based admin portal, payments, automated invoices, and CI/CD.
-- **1st Place, HACKDAYS MSRIT** (`Sep 2026`) — Won among 500+ students (team of 3) with [LLM Router](https://github.com/sanskar379tiwari-prog/LLM_Router).
+- **1st Place, HACKDAYS MSRIT** (`Sep 2026`) — Won among 100+ teams (team of 3) with [LLM Router](https://github.com/sanskar379tiwari-prog/LLM_Router).
 - **SIH 2026 Nominee** — Shortlisted and nominated by MSRIT (Team 6th Sense, problem `SIH26143`).
 
 ## Open Source
